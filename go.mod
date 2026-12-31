@@ -1,6 +1,6 @@
 module github.com/hbesfb/bedfusion
 
-go 1.23.3
+go 1.25.0
 
 require (
 	github.com/alecthomas/kong v1.4.0
@@ -12,6 +12,6 @@ require (
 
 require (
 	github.com/kr/text v0.2.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
